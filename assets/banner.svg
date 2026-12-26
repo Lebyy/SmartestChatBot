@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">SmartestChatBot</title>
+  <desc id="desc">SmartestChatBot: a small chatbot client for the Lebyy API.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#061126"/><stop offset="55%" stop-color="#0c2a4a"/><stop offset="100%" stop-color="#0f3b5c"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#818cf8"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="50"/></filter>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="27" fill="none" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+  <g opacity="0.42" filter="url(#blur)"><circle cx="900" cy="40" r="85" fill="#38bdf8"/><circle cx="1070" cy="280" r="100" fill="#818cf8"/></g>
+  <g transform="translate(64 52)">
+    <rect width="180" height="30" rx="15" fill="#bae6fd" fill-opacity="0.12" stroke="#bae6fd" stroke-opacity="0.35"/>
+    <circle cx="17" cy="15" r="5" fill="#38bdf8"/>
+    <text x="30" y="20" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">CHATBOT PACKAGE</text>
+    <text x="0" y="113" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="66" font-weight="750" letter-spacing="-2">SmartestChatBot</text>
+    <text x="2" y="164" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24">A small chatbot client for the Lebyy API.</text>
+  </g>
+  <g transform="translate(790 58)">
+    <rect width="346" height="204" rx="22" fill="#07111f" fill-opacity="0.82" stroke="#94a3b8" stroke-opacity="0.3"/>
+    <rect x="22" y="25" width="198" height="38" rx="12" fill="#1e293b"/>
+    <text x="38" y="49" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14">hello there</text>
+    <rect x="86" y="80" width="238" height="44" rx="14" fill="url(#accent)"/>
+    <circle cx="112" cy="102" r="5" fill="#e0f2fe"/><circle cx="130" cy="102" r="5" fill="#e0f2fe"/><circle cx="148" cy="102" r="5" fill="#e0f2fe"/>
+    <circle cx="286" cy="136" r="24" fill="#0b2540" stroke="#60a5fa" stroke-opacity="0.5"/>
+    <circle cx="286" cy="136" r="16" fill="none" stroke="#7dd3fc" stroke-width="2"/>
+    <path d="M270 136 H302 M286 120 C276 130 276 142 286 152 M286 120 C296 130 296 142 286 152" fill="none" stroke="#7dd3fc" stroke-width="2"/>
+    <text x="24" y="145" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13">translate in and out</text>
+    <text x="24" y="166" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12">when language is not en</text>
+  </g>
+</svg>

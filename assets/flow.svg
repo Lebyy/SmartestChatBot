@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="220" viewBox="0 0 1080 220" role="img" aria-labelledby="title desc">
+  <title id="title">SmartestChatBot request flow</title>
+  <desc id="desc">A message and language code go to Client.chat(), then to the Lebyy API chatbot endpoint with the token, then back as a translated reply.</desc>
+  <rect width="1080" height="220" rx="22" fill="#0b1220"/>
+  <rect x="1" y="1" width="1078" height="218" rx="21" fill="none" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <g transform="translate(34 48)"><rect width="226" height="124" rx="18" fill="#111c35" stroke="#38bdf8" stroke-opacity="0.55"/><text x="20" y="36" fill="#f8fafc" font-size="17" font-weight="700">Your app</text><text x="20" y="66" fill="#cbd5e1" font-size="13">message + language</text><text x="20" y="88" fill="#94a3b8" font-size="12">Client.chat()</text></g>
+    <path d="M260 110 H300" stroke="#38bdf8" stroke-width="2.5"/><path d="M293 103 L300 110 L293 117" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+    <g transform="translate(300 48)"><rect width="236" height="124" rx="18" fill="#111c35" stroke="#38bdf8" stroke-opacity="0.55"/><text x="20" y="36" fill="#f8fafc" font-size="17" font-weight="700">Translate</text><text x="20" y="66" fill="#cbd5e1" font-size="13">question to English</text><text x="20" y="88" fill="#94a3b8" font-size="12">when needed</text></g>
+    <path d="M536 110 H576" stroke="#38bdf8" stroke-width="2.5"/><path d="M569 103 L576 110 L569 117" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+    <g transform="translate(576 48)"><rect width="226" height="124" rx="18" fill="#111c35" stroke="#818cf8" stroke-opacity="0.65"/><text x="20" y="36" fill="#f8fafc" font-size="17" font-weight="700">Lebyy API</text><text x="20" y="66" fill="#cbd5e1" font-size="13">GET /api/chatbot</text><text x="20" y="88" fill="#94a3b8" font-size="12">token header</text></g>
+    <path d="M802 110 H842" stroke="#38bdf8" stroke-width="2.5"/><path d="M835 103 L842 110 L835 117" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+    <g transform="translate(842 48)"><rect width="206" height="124" rx="18" fill="#111c35" stroke="#38bdf8" stroke-opacity="0.55"/><text x="20" y="36" fill="#f8fafc" font-size="17" font-weight="700">Reply</text><text x="20" y="66" fill="#cbd5e1" font-size="13">translated back</text><text x="20" y="88" fill="#94a3b8" font-size="12">to requested language</text></g>
+  </g>
+</svg>

@@ -1,162 +1,70 @@
-<p align="center"><a href="https://nodei.co/npm/smartestchatbot/"><img src="https://nodei.co/npm/smartestchatbot.png"></a></p>
-<p align="center"><img src="https://img.shields.io/npm/v/smartestchatbot?style=for-the-badge"> <img src="https://img.shields.io/github/repo-size/Lebyy/smartestchatbot?style=for-the-badge"> <img src="https://img.shields.io/npm/l/smartestchatbot?style=for-the-badge"> <img src="https://img.shields.io/npm/dt/smartestchatbot?style=for-the-badge"> <img src="https://img.shields.io/github/contributors/Lebyy/smartestchatbot?style=for-the-badge"> <img src="https://img.shields.io/github/package-json/dependency-version/Lebyy/smartestchatbot/superagent?style=for-the-badge"> <a href="https://discord.gg/pndumb6J3t" target="_blank"> <img alt="Discord" src="https://img.shields.io/badge/Chat-Click%20here-7289d9?style=for-the-badge&logo=discord"> </a></p>
+<h1 align="center">SmartestChatBot</h1>
+<p align="center">
+  <img src="assets/banner.svg" alt="SmartestChatBot banner: a small chatbot client for the Lebyy API" width="100%">
+</p>
+<p align="center">
+  <a href="https://www.npmjs.com/package/smartestchatbot"><img alt="npm version" src="https://img.shields.io/npm/v/smartestchatbot?style=for-the-badge"></a>
+  <a href="https://www.npmjs.com/package/smartestchatbot"><img alt="npm downloads" src="https://img.shields.io/npm/dt/smartestchatbot?style=for-the-badge"></a>
+  <a href="https://github.com/Lebyy/SmartestChatBot/blob/master/LICENSE"><img alt="License: Apache 2.0" src="https://img.shields.io/npm/l/smartestchatbot?style=for-the-badge"></a>
+  <a href="https://github.com/Lebyy/SmartestChatBot/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/Lebyy/smartestchatbot?style=for-the-badge"></a>
+  <a href="https://discord.gg/pndumb6J3t"><img alt="Support Discord" src="https://img.shields.io/badge/Chat-Discord-7289d9?style=for-the-badge&logo=discord"></a>
+</p>
 
-# SmartestChatBot
+## 🤖 What it does
 
-SmartestChatBot is a quick way to easily make your own Chat Bot which can reply in multiple languages!
+SmartestChatBot is a small client for the Lebyy API chatbot endpoint. Pass a token, a message, and a language code, and it returns a reply. The client translates the question to English when needed and translates the reply back.
 
-This package is just for Entertainment Purpose.
+The package is intended for entertainment use.
 
-#
-### ❔ [Support](https://discord.gg/pndumb6J3t)
-### 📂 [NPM](https://npmjs.com/smartestchatbot)
-### 📝 [Example Discord Bot](https://github.com/Lebyy/SmartestChatBot-Example)
-#
+## 🧭 How it works
 
-#
-## ❓ How to obtain an API Token?
-> **You can visit [api.lebyy.me/dashboard](https://api.lebyy.me/dashboard) to obtain an API Token.**
-#
+<p align="center">
+  <img src="assets/flow.svg" alt="Request flow: a message and language code go to Client.chat(), then to the Lebyy API chatbot endpoint with the token, then back as a translated reply." width="100%">
+</p>
 
-# Quick Example
- 
-**Javascript:**
+`Client` uses `superagent` for the request and `translatte` for the language handling. Both dependencies are declared in `package.json`.
+
+## 🚀 Quick example
+
 ```js
-// Importing The Package
-const smartestchatbot = require('smartestchatbot');
+const smartestchatbot = require("smartestchatbot");
 
 const client = new smartestchatbot.Client("API_TOKEN");
 
-client.chat({message:"Hello, How are you?", name:"SmartestChatbot", owner:"CoolOwnerName", user: CoolUniqueUserId-In-NumberType}, "CoolLanguage").then(reply => {
-console.log(reply);
-// The module will reply based on the message!
+client.chat(
+  {
+    message: "Hello, how are you?",
+    name: "SmartestChatBot",
+    master: "CoolOwnerName",
+    user: 1234567890,
+  },
+  "en"
+).then((reply) => {
+  console.log(reply);
 });
 ```
 
-**Typescript supported!
-Example: (Coming Soon!)**
-#
+Pass a Lebyy API token to `new Client(token)`. The client calls `https://api.lebyy.me/api/chatbot` with that token in the `Authorization` header.
 
-> # A clean and tidy list of the currently supported languages: 
-**Language Name**|**Language Code**
-:-----:|:-----:
-Automatic|auto
-Afrikaans|af
-Albanian|sq
-Amharic|am
-Arabic|ar
-Armenian|hy
-Azerbaijani|az
-Basque|eu
-Belarusian|be
-Bengali|bn
-Bosnian|bs
-Bulgarian|bg
-Catalan|ca
-Cebuano|ceb
-Chichewa|ny
-Chinese (Simplified)|zh
-Chinese (Simplified)|zh-cn
-Chinese (Traditional)|zh-tw
-Corsican|co
-Croatian|hr
-Czech|cs
-Danish|da
-Dutch|nl
-English|en
-Esperanto|eo
-Estonian|et
-Filipino|tl
-Finnish|fi
-French|fr
-Frisian|fy
-Galician|gl
-Georgian|ka
-German|de
-Greek|el
-Gujarati|gu
-Haitian Creole|ht
-Hausa|ha
-Hawaiian|haw
-Hebrew|he
-Hebrew|iw
-Hindi|hi
-Hmong|hmn
-Hungarian|hu
-Icelandic|is
-Igbo|ig
-Indonesian|id
-Irish|ga
-Italian|it
-Japanese|ja
-Javanese|jw
-Kannada|kn
-Kazakh|kk
-Khmer|km
-Korean|ko
-Kurdish (Kurmanji)|ku
-Kyrgyz|ky
-Lao|lo
-Latin|la
-Latvian|lv
-Lithuanian|lt
-Luxembourgish|lb
-Macedonian|mk
-Malagasy|mg
-Malay|ms
-Malayalam|ml
-Maltese|mt
-Maori|mi
-Marathi|mr
-Mongolian|mn
-Myanmar (Burmese)|my
-Nepali|ne
-Norwegian|no
-Pashto|ps
-Persian|fa
-Polish|pl
-Portuguese|pt
-Punjabi|pa
-Romanian|ro
-Russian|ru
-Samoan|sm
-Scots Gaelic|gd
-Serbian|sr
-Sesotho|st
-Shona|sn
-Sindhi|sd
-Sinhala|si
-Slovak|sk
-Slovenian|sl
-Somali|so
-Spanish|es
-Sundanese|su
-Swahili|sw
-Swedish|sv
-Tajik|tg
-Tamil|ta
-Telugu|te
-Thai|th
-Turkish|tr
-Ukrainian|uk
-Urdu|ur
-Uzbek|uz
-Vietnamese|vi
-Welsh|cy
-Xhosa|xh
-Yiddish|yi
-Yoruba|yo
-Zulu|zu
+## 🌍 Languages
 
-# Credits
- 
-Made by Lebyy_Dev.
+The `language` argument is checked with `translatte`. English uses `en` and skips translation. Other values are translated in and out by the client.
 
+## 🧩 TypeScript
 
-# Enjoying SmartestChatBot?
-Consider donating! 
+TypeScript typings are included at `typings/index.d.ts`.
 
-<a href="https://www.buymeacoffee.com/lebyydev" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
-<a href='https://ko-fi.com/N4N04B26C' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi3.png?v=2' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+## 🔗 Links
 
-Thanks 😊
+- [npm package](https://www.npmjs.com/package/smartestchatbot)
+- [Example Discord bot](https://github.com/Lebyy/SmartestChatBot-Example)
+- [Support Discord](https://discord.gg/pndumb6J3t)
+- [Issues](https://github.com/Lebyy/SmartestChatBot/issues)
+
+## 🙌 Credits
+
+Built by **Lebyy**.
+
+## 📝 License
+
+[Apache 2.0](https://github.com/Lebyy/SmartestChatBot/blob/master/LICENSE)
